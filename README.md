@@ -1,9 +1,8 @@
 <div align="center">
 
-<!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=Dr.%20Sunil%20Kalmath&fontSize=48&fontColor=e94560&animation=fadeIn&fontAlignY=38&desc=Interventional%20Radiologist%20%C2%B7%20AI%20Integrator%20%C2%B7%20Medical%20Innovator&descAlignY=58&descColor=a8b2d8" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=E94560&center=true&vCenter=true&width=600&lines=Senior+Interventional+Radiologist+%F0%9F%A9%BA;AI+%26+LLM+Orchestration+Builder+%F0%9F%A4%96;Homelab+%26+Docker+Enthusiast+%F0%9F%90%B3;Medical+Device+Innovator+%F0%9F%94%AC;Bengaluru%2C+India+%F0%9F%87%AE%F0%9F%87%B3)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=E94560&center=true&vCenter=true&width=600&lines=Senior+Interventional+Radiologist+%F0%9F%A9%BA;Oncologic+IR+%7C+Sri+Shankara+Cancer+Hospital;AI+%26+LLM+Orchestration+Builder+%F0%9F%A4%96;Homelab+%26+Docker+Enthusiast+%F0%9F%90%B3;Medical+Device+Innovator+%F0%9F%94%AC;Bengaluru%2C+India+%F0%9F%87%AE%F0%9F%87%B3)](https://git.io/typing-svg)
 
 </div>
 
@@ -12,28 +11,32 @@
 ## 🧬 About Me
 
 ```yaml
-name: Dr. Sunil Kalmath
-role: Interventional Radiologist
+name:        Dr. Sunil Kalmath
+role:        Interventional Radiologist — Oncologic & Vascular IR
 affiliation: Sri Shankara Cancer Hospital & Research Centre, Bengaluru
-experience: 10+ years in clinical interventional radiology
-location: Bengaluru, Karnataka, India
+equipment:   Philips Azurion 7 — Image-Guided Therapy Suite
+experience:  10+ years in clinical interventional radiology
+location:    Bengaluru, Karnataka, India
+linkedin:    linkedin.com/in/dr-sunil-kalmath-a0323626
 
 clinical_domains:
-  - Vascular & Oncologic Interventions
-  - Image-Guided Procedures (USG / CT / Fluoro)
-  - Tumour Ablation & Embolisation
+  - Oncologic IR (TACE, Y-90 TARE, Tumour Ablation, Embolisation)
+  - Intra-arterial therapies (Lu-177 DOTA-PRRT, Retinoblastoma chemo)
+  - Vascular & Lymphatic Interventions
+  - Image-Guided Procedures (USG / CT / Fluoro / PET-CT guided)
+  - Pelvic Venous Congestion Syndrome
   - Neurointerventional Techniques
 
 technology_stack:
-  ai_agents:     [ZeroClaw, OpenClaw, Claude, GPT-4, Groq, Gemini]
-  infra:         [Docker, Portainer, Raspberry Pi, Tailscale VPN]
-  tools:         [Obsidian, rclone, Jellyfin, Telegram Bots]
-  languages:     [Bash, YAML, TOML, Markdown]
+  ai_agents:  [ZeroClaw, OpenClaw, Claude, GPT-4, Groq, Gemini]
+  infra:      [Docker, Portainer, Raspberry Pi, Tailscale VPN]
+  tools:      [Obsidian, rclone, Jellyfin, Telegram Bots]
+  languages:  [Bash, YAML, TOML, Markdown]
 
 currently_exploring:
   - Local LLM deployment on edge devices
   - Raspberry Pi medical device prototyping
-  - MCP tool integrations for clinical workflows
+  - MCP tool integrations for clinical IR workflows
   - Medtech startup advisory & co-founding
 
 open_to:
@@ -45,32 +48,80 @@ open_to:
 
 ---
 
-## 🩺 Clinical Expertise
+## 🏥 Clinical Expertise
 
 <table>
   <tr>
     <td valign="top" width="50%">
 
-**Vascular & Oncologic**
-- Arterial/venous embolisation (hepatic, uterine, peripheral)
-- TACE for HCC & solid tumours
-- Tumour ablation — thyroid, hepatic, adrenal
-- Varicose vein endovenous interventions
-- Central venous access, PICC, port placement
+**Oncologic & Locoregional Therapies**
+- TACE (Transarterial Chemoembolisation) for HCC & solid tumours
+- Y-90 TARE (Transarterial Radioembolisation)
+- Intra-arterial Lu-177 DOTA-PRRT
+- Intra-arterial chemotherapy for retinoblastoma
+- Tumour ablation — thyroid, hepatic, adrenal, soft tissue
+- Vertebroplasty & kyphoplasty
+- Somatostatin analogue therapy in IR
 
     </td>
     <td valign="top" width="50%">
 
-**Image-Guided & Diagnostic**
+**Vascular, Lymphatic & Interventional**
+- Arterial & venous embolisation (hepatic, uterine, peripheral)
+- Pelvic venous congestion syndrome treatment
+- Paediatric embolisations
+- Varicose vein endovenous interventions
+- Central venous access, PICC, port placement
 - USG-guided biopsy & drainage (breast, liver, thyroid, LN)
-- Biliary & ampullary interventions
-- Transplant radiology support
-- MSK guided injections (shoulder, hand/wrist)
-- DTI & advanced neuroimaging interpretation
+- Ampullary, biliary & pancreatic interventions
+- Sepsis management in IR patients
+- Transplant radiology interventional support
+
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+
+**Neuro & MSK**
+- Neurointervention techniques & exposure
+- DTI (Diffusion Tensor Imaging) interpretation
+- Shoulder & hand/wrist guided injections
+- Medicolegal diagnostic imaging
+
+    </td>
+    <td valign="top" width="50%">
+
+**Diagnostics & Imaging**
+- Comprehensive USG (Callen's level)
+- Mammography (Atlas of Mammography — Shaw)
+- Medical informatics in imaging
+- CT & MRI reporting
+- PET-CT & gamma camera guided procedures
 
     </td>
   </tr>
 </table>
+
+---
+
+## 🏗️ Department — Sri Shankara Cancer Hospital IR
+
+> **High-volume Oncologic IR referral unit** — Philips Azurion 7 Image-Guided Therapy Suite
+
+```
+Capacity:  10 daycare beds · 2 IR OPDs · 1 USG OPD · 1 Cath Lab Suite
+Shared:    CT · PET-CT · Gamma Camera
+
+Multidisciplinary Collaborations:
+  Surgical Oncology · Medical Oncology · Radiation Oncology
+  Pediatric Oncology · BMT · Head & Neck · Breast · Gynec-Onco
+  Critical Care · Pain & Palliative Medicine
+
+Signature Procedures:
+  TACE · Y-90 TARE · Lu-177 DOTA-PRRT · Vertebroplasty
+  Retinoblastoma IA Chemo · Paediatric Embolisations
+  Uterine Fibroid Embolisation · PVCS Treatment
+```
 
 ---
 
@@ -83,6 +134,7 @@ open_to:
 - Skill integrations: `skill-finder`, `clawhub CLI`, `web-search`, custom IR skills
 - LLM backends: Claude · GPT-4 · Groq · Gemini — unified via OpenClaw API gateway
 - Telegram bot interface for real-time natural language commands
+- Obsidian vault integration via MCP tools for knowledge retrieval
 
 ---
 
@@ -115,15 +167,25 @@ open_to:
 
 ---
 
+## 💬 Presentations & Thought Leadership
+
+- **Somatostatin Analogues in Interventional Radiology** — CME/Conference talk
+- **Pelvic Venous Congestion Syndrome** — Clinical review & management
+- **Testicular Infarction as IR Complication** — Case-based presentation
+- **Sepsis Identification & Management in IR Patients** — Clinical protocol
+- **Ampullary & Pancreatic Interventions** — Procedural case series
+
+---
+
 ## 📚 Currently Reading
 
-<!--START_SECTION:books-->
 - 🧠 *Interventional Neuroradiology Techniques*
 - 📈 *Futures & Options for Dummies*
 - 🫀 *A History of the Brain*
-- 🦴 *Hand & Wrist Biomechanics*
-- 🩻 *Callen's Ultrasonography* (Advanced Appendices)
-<!--END_SECTION:books-->
+- 🥴 *Hand & Wrist Biomechanics*
+- 🩺 *Callen's Ultrasonography* (Advanced Appendices)
+- 💻 *Informatics in Medical Imaging*
+- 📖 *The Class* — Erich Segal
 
 ---
 
@@ -161,8 +223,8 @@ open_to:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dr-sunil-kalmath-a0323626/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunilgenext@gmail.com)
 [![Notion Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/32072ea6dce6813fa9f4db1dd4a50fc8)
 
 *"A clinician who builds — not because it's easy, but because I see the gap."*
